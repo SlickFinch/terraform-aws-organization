@@ -2,7 +2,7 @@
 
 module "control_tower_admin_role" {
   source  = "terraform-aws-modules/iam/aws//modules/iam-role"
-  version = "~> 6.8"
+  version = "6.12.0"
   count   = local.create_control_tower_roles ? 1 : 0
 
   name            = "AWSControlTowerAdmin"
@@ -34,7 +34,7 @@ module "control_tower_admin_role" {
 
 module "control_tower_cloudtrail_role" {
   source  = "terraform-aws-modules/iam/aws//modules/iam-role"
-  version = "~> 6.8"
+  version = "6.12.0"
   count   = local.create_control_tower_roles ? 1 : 0
 
   name            = "AWSControlTowerCloudTrailRole"
@@ -58,7 +58,7 @@ module "control_tower_cloudtrail_role" {
 
 module "control_tower_stackset_role" {
   source  = "terraform-aws-modules/iam/aws//modules/iam-role"
-  version = "~> 6.8"
+  version = "6.12.0"
   count   = local.create_control_tower_roles ? 1 : 0
 
   name            = "AWSControlTowerStackSetRole"
