@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1
+
+- Pin the `iam-role` module of the Control Tower service roles to 6.12.0. The lock file doesn't cover modules, so the old range (`~> 6.8`) let a new release in without a change here. No input or output changes.
+
 ## v1.1.0
 
 - Add `enable_ram_sharing_with_organization` (default `false`).

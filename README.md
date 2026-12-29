@@ -64,7 +64,7 @@ See [examples/complete](examples/complete) for every feature.
 
 ```hcl
 module "organization" {
-  source = "git::https://github.com/SlickFinch/terraform-aws-organization.git?ref=v1.1.0"
+  source = "git::https://github.com/SlickFinch/terraform-aws-organization.git?ref=v1.1.1"
 
   # ... organizational_units and accounts, with log-archive and audit in Security ...
 
@@ -146,9 +146,9 @@ Releases follow [semantic versioning](https://semver.org). Each release is a `vM
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_control_tower_admin_role"></a> [control\_tower\_admin\_role](#module\_control\_tower\_admin\_role) | terraform-aws-modules/iam/aws//modules/iam-role | ~> 6.8 |
-| <a name="module_control_tower_cloudtrail_role"></a> [control\_tower\_cloudtrail\_role](#module\_control\_tower\_cloudtrail\_role) | terraform-aws-modules/iam/aws//modules/iam-role | ~> 6.8 |
-| <a name="module_control_tower_stackset_role"></a> [control\_tower\_stackset\_role](#module\_control\_tower\_stackset\_role) | terraform-aws-modules/iam/aws//modules/iam-role | ~> 6.8 |
+| <a name="module_control_tower_admin_role"></a> [control\_tower\_admin\_role](#module\_control\_tower\_admin\_role) | terraform-aws-modules/iam/aws//modules/iam-role | 6.12.0 |
+| <a name="module_control_tower_cloudtrail_role"></a> [control\_tower\_cloudtrail\_role](#module\_control\_tower\_cloudtrail\_role) | terraform-aws-modules/iam/aws//modules/iam-role | 6.12.0 |
+| <a name="module_control_tower_stackset_role"></a> [control\_tower\_stackset\_role](#module\_control\_tower\_stackset\_role) | terraform-aws-modules/iam/aws//modules/iam-role | 6.12.0 |
 
 ## Resources
 
