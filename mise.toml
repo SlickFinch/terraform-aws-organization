@@ -1,5 +1,5 @@
 [tools]
-opentofu = "1.13.1"
-tflint = "0.64.0"
-terraform-docs = "0.24.0"
-pre-commit = "latest"
+opentofu = "1.13.14"
+tflint = "0.66.0"
+terraform-docs = "0.25.1"
+pre-commit = "4.7.0"
